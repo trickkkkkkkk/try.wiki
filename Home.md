@@ -1,6 +1,6 @@
-###this is a test
-register api
-           {
-               "id":"",
-               "pwd":""
-           }
+### this is a test  
+>register api  
+  {  
+    "id":"",  
+    "pwd":""  
+   }
